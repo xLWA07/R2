@@ -1,0 +1,17 @@
+{
+    "token": "MTQzMDc2MDkyNzM4NDQzNjc2Ng.GSDW80.a4gQd0T8f2GLnLepK8jCmKGi-k5_IKbW64XNAc",
+    "guildId": "1320579311140605982",
+    "logChannelId": "1431704061404643489",
+    "voiceChannelId": "1320579311954165767",
+    "lavalink": {
+      "nodes": [
+        {
+          "name": "main",
+          "host": "lava-v4.ajieblogs.eu.org",
+          "port": 443,
+          "secure": true,
+          "password": "youshallnotpass"
+        }
+      ]
+    }
+  }
